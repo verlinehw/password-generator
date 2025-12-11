@@ -6,5 +6,5 @@ This project is made using Python 3 and can run both on PC and Android.
 - Randomness
 # How To Run
 1. Clone or download this repository.
-2. Open `password_generator' in your Python environment.
+2. Open `password_generator.py' in your Python environment.
 3. Run the program
